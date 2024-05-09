@@ -1,4 +1,4 @@
-![](https://static.vecteezy.com/system/resources/previews/005/311/449/non_2x/artificial-intelligence-digital-brain-technology-banner-template-flat-illustration-editable-of-square-background-for-social-media-or-greetings-card-vector.jpg)
+![](https://www.deskera.com/blog/content/images/wordpress/2017/04/artificial-intelligence-helps-indian-startups-smes-boost-production-efficiency.jpg)
 
 # Bienvenidos
 
