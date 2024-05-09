@@ -7,7 +7,7 @@ Hay que tomar en cuenta que los Juegos de Invierno y Verano se celebraron en el 
 Contenido
 El archivo atleta_events.csv contiene 271116 filas y 15 columnas. Cada fila corresponde a un atleta individual que compite en un evento olímpico individual (evento-atleta). Las columnas son:
 
-* **ID **- Número único para cada deportista
+* *ID*- Número único para cada deportista
 * **Nombre **- Nombre del atleta
 * **Sexo **- M o F
 * **Edad **- Entero
