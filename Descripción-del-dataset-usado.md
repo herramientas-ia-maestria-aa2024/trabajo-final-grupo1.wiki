@@ -7,21 +7,21 @@ Hay que tomar en cuenta que los Juegos de Invierno y Verano se celebraron en el 
 Contenido
 El archivo atleta_events.csv contiene 271116 filas y 15 columnas. Cada fila corresponde a un atleta individual que compite en un evento olímpico individual (evento-atleta). Las columnas son:
 
-* *ID* - Número único para cada deportista
-* *Nombre* - Nombre del atleta
-* *Sexo* - M o F
-* *Edad* - Entero
-* *Altura* - En centímetros
-* *Peso* - En kilogramos
-* *Equipo* - Nombre del equipo
-* *NOC* - Código de 3 letras del Comité Olímpico Nacional
-* *Juegos* - Año y temporada
-* *Año* - Entero
-* *Temporada* - verano o invierno
-* *Ciudad* - Ciudad anfitriona
-* *Deporte* - Deporte
-* *Evento* - Evento
-* *Medalla* - oro, plata, bronce o NA
+* *ID*:  Número único para cada deportista
+* *Nombre*:  Nombre del atleta
+* *Sexo*:  M o F
+* *Edad*:  Entero
+* *Altura*:  En centímetros
+* *Peso*:  En kilogramos
+* *Equipo*:  Nombre del equipo
+* *NOC*:  Código de 3 letras del Comité Olímpico Nacional
+* *Juegos*:  Año y temporada
+* *Año*:  Entero
+* *Temporada*:  verano o invierno
+* *Ciudad*:  Ciudad anfitriona
+* *Deporte*:  Deporte
+* *Evento*:  Evento
+* *Medalla*:  oro, plata, bronce o NA
 
 Agradecimientos
 Los datos olímpicos disponibles en www.sports-reference.com son el resultado de una increíble cantidad de investigaciones realizadas por un grupo de entusiastas de la historia olímpica y autoproclamados "estadistas". Consulte su blog para obtener más información. Todo lo que hice fue consolidar sus décadas de trabajo en un formato conveniente para el análisis de datos.
