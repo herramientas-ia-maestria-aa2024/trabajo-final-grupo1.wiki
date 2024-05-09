@@ -6,5 +6,6 @@
 
 ### TRABAJO FINAL
 
-### PROFESOR
-Ing. René Rolando Elizalde Solano Mgtr.
+***
+
+### PROFESOR: Ing. René Rolando Elizalde Solano Mgtr.
