@@ -17,16 +17,3 @@ Es una librería de visualización interactiva para Python que se centra en la c
 ## PyWalker:
 PyWalker es una herramienta de análisis de código estático para Python que permite identificar dependencias entre módulos, funciones y clases en un proyecto de Python. Esta herramienta es útil para comprender la estructura y la complejidad de un proyecto de software, así como para identificar posibles problemas de diseño y mantenibilidad. (M. Skowronski, PyWalker: A tool for static code analysis of Python projects, (2019). https://github.com/morfa/pywalker).
 
-## Bibliografía:
-
-* Harris, C.R., Millman, K.J., van der Walt, S.J. et al. (2020). Array programming with NumPy. Nature, 585, 357–362.
-
-* McKinney, W. (2010). Data Structures for Statistical Computing in Python. Proceedings of the 9th Python in Science Conference.
-
-* Hunter, J.D. (2007). Matplotlib: A 2D Graphics Environment. Computing in Science & Engineering, 9(3), 90–95.
-
-* Waskom, M., seaborn: statistical data visualization. Journal of Open Source Software, 6(60), 3021.
-
-* Bokeh Development Team. (2020). Bokeh: Python library for interactive visualization.
-
-* M. Skowronski, PyWalker: A tool for static code analysis of Python projects, (2019).
