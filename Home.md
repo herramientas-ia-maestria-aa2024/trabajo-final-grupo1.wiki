@@ -1,6 +1,6 @@
 # Bienvenidos
 
-Este repositorio muestra como cargar datos a pandas desde desde dos fuetes de información diferentes, la primera desde un archivo .csv y la segunda desde un servicio web que expone una api que permite consultar la información, pero que requiere autenticación y realizar las respectivas peticiones para obtener la información en formato json.
+Este repositorio muestra como cargar datos a pandas desde dos fuetes de información diferentes, la primera desde un archivo .csv y la segunda desde un servicio web que expone una api que permite consultar la información, pero que requiere autenticación y realizar las respectivas peticiones para obtener la información en formato json.
 
 Posteriormente se realiza la unión de los datos desde las dos fuentes explicadas en el párrafo anterior a los mismos que se les aplica EVA para la limpieza, homogeneización y corrección de datos de tal forma que la data queda lista para ser usada.
 
