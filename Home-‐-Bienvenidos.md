@@ -1,6 +1,6 @@
 ![](https://www.deskera.com/blog/content/images/wordpress/2017/04/artificial-intelligence-helps-indian-startups-smes-boost-production-efficiency.jpg)
 
-# Bienvenidos
+# Introducción
 
 Este repositorio muestra como cargar datos a pandas desde dos fuetes de información diferentes, la primera desde un archivo .csv y la segunda desde un servicio web que expone una api que permite consultar la información, pero que requiere autenticación y realizar las respectivas peticiones para obtener la información en formato json.
 
