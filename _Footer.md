@@ -1,2 +1,2 @@
 # Grupo 1:
-### Edison Ramirez, Hernan Sanchez y Franklin Pachar
+### Edison Ramirez, Byron Acaro y Franklin Pachar
